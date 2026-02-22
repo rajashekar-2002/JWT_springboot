@@ -1,0 +1,36 @@
+
+First add some roles in DB
+
+db.roles.insertMany([
+   { name: "ROLE_USER" },
+   { name: "ROLE_MODERATOR" },
+   { name: "ROLE_ADMIN" },
+])
+
+
+
+
+
+POST
+
+http://localhost:8080/api/auth/signup
+
+Body (JSON)
+
+{
+  "username": "john",
+  "email": "john@email.com",
+  "password": "123456"
+}
+
+{"message":"User registered successfully!"}
+
+
+
+
+{
+  "username": "admin1",
+  "email": "admin@email.com",
+  "password": "123456",
+  "roles": ["admin"]
+}
